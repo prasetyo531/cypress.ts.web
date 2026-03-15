@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+cypress/downloads
+cypress/screenshots
+cypress/videos
+reports
+allure-results
+cypress.env.json

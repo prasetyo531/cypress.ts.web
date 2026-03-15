@@ -1,0 +1,12 @@
+{
+  "standard": {
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "role": "standard"
+  },
+  "lockedOut": {
+    "username": "locked_out_user",
+    "password": "secret_sauce",
+    "role": "locked-out"
+  }
+}

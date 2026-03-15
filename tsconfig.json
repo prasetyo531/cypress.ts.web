@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM"],
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "types": ["cypress", "node"],
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "strict": true,
+    "baseUrl": ".",
+    "paths": {
+      "@config/*": ["cypress/config/*"],
+      "@core/*": ["cypress/core/*"],
+      "@fixtures/*": ["cypress/fixtures/*"],
+      "@pages/*": ["cypress/pages/*"],
+      "@support/*": ["cypress/support/*"]
+    }
+  },
+  "include": ["cypress/**/*.ts", "cypress.config.ts"]
+}
